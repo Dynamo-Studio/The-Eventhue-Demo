@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>The Eventhue | Best Event Planner & Wedding Decorator in Indore</title>
+    <meta name="description" content="The Eventhue is Indore's top-rated event planning company. Specializing in luxury weddings, corporate events, and theme parties with 5-star service.">
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1a227f",
+                        "accent-magenta": "#d81b60",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#121320",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "heading": ["Montserrat", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+    
+    <style>
+        .font-heading { font-family: 'Montserrat', sans-serif; }
+        .font-display { font-family: 'Inter', sans-serif; }
+        
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate-fade-in {
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            opacity: 0;
+        }
+        
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        #whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            z-index: 1000;
+            transition: transform 0.3s ease;
+        }
+        #whatsapp-float:hover { transform: scale(1.1); }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 overflow-x-hidden selection:bg-accent-magenta selection:text-white">
+
+<a href="https://wa.me/917987163098" id="whatsapp-float" target="_blank">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<header class="sticky top-0 z-50 w-full bg-white/80 dark:bg-background-dark/80 backdrop-blur-lg border-b border-slate-200 dark:border-slate-800 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <div class="text-primary dark:text-accent-magenta group-hover:rotate-12 transition-transform duration-300">
+                    <span class="material-symbols-outlined text-4xl">celebration</span>
+                </div>
+                <h2 class="font-heading text-2xl font-black tracking-tight text-primary dark:text-white uppercase">The Eventhue</h2>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="text-sm font-bold text-primary dark:text-accent-magenta" href="index.html">Home</a>
+                <a class="text-sm font-semibold hover:text-primary dark:hover:text-accent-magenta transition-colors" href="services.html">Services</a>
+                <a class="text-sm font-semibold hover:text-primary dark:hover:text-accent-magenta transition-colors" href="portfolio.html">Portfolio</a>
+                <a class="text-sm font-semibold hover:text-primary dark:hover:text-accent-magenta transition-colors" href="contact.html">Contact</a>
+            </nav>
+            
+            <div class="flex items-center gap-4">
+                <a href="tel:+917987163098" class="hidden md:flex items-center gap-2 bg-primary text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-accent-magenta hover:shadow-lg hover:shadow-accent-magenta/30 transition-all duration-300">
+                    Call Now <span class="material-symbols-outlined text-sm">call</span>
+                </a>
+                <button id="mob-toggle" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 md:hidden hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div id="mob-menu" class="fixed inset-0 bg-black/60 z-[90] hidden backdrop-blur-sm transition-opacity"></div>
+<div id="mob-sidebar" class="fixed top-0 right-0 h-full w-[80%] max-w-sm bg-white dark:bg-background-dark z-[100] flex flex-col pt-24 px-8 transition-transform duration-300 transform translate-x-full border-l border-slate-200 dark:border-slate-800 shadow-2xl">
+    <button id="mob-close" class="absolute top-6 right-6 text-slate-900 dark:text-white p-2 hover:text-accent-magenta transition-colors bg-slate-100 dark:bg-slate-800 rounded-full">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+    <nav class="flex flex-col gap-6 w-full">
+        <a href="index.html" class="text-2xl font-black text-primary dark:text-accent-magenta border-b border-slate-100 dark:border-slate-800 pb-4">Home</a>
+        <a href="services.html" class="text-xl font-bold text-slate-900 dark:text-white hover:text-primary pb-4">Services</a>
+        <a href="portfolio.html" class="text-xl font-bold text-slate-900 dark:text-white hover:text-primary pb-4">Portfolio</a>
+        <a href="contact.html" class="text-xl font-bold text-slate-900 dark:text-white hover:text-primary pb-4">Contact</a>
+        <a href="https://wa.me/917987163098" class="mt-4 bg-primary text-white text-center py-4 rounded-xl font-bold">WhatsApp Us</a>
+    </nav>
+</div>
+
+<main>
+    <section class="relative pt-20 pb-32 lg:pt-32 lg:pb-40 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+                <div class="flex flex-col gap-8 animate-fade-in">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white dark:bg-slate-800 shadow-sm border border-slate-100 dark:border-slate-700 text-xs font-bold uppercase tracking-wider w-fit">
+                        <span class="relative flex h-2.5 w-2.5">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-magenta opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-accent-magenta"></span>
+                        </span>
+                        <span class="text-slate-700 dark:text-slate-300">5.0 ★ Google Rating | 26 Reviews</span>
+                    </div>
+                    <h1 class="font-heading text-5xl sm:text-6xl lg:text-7xl font-black leading-[1.1] tracking-tighter text-slate-900 dark:text-white">
+                        Your Vision, <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent-magenta">Our Magic.</span>
+                    </h1>
+                    <p class="text-lg sm:text-xl text-slate-600 dark:text-slate-400 max-w-lg leading-relaxed">
+                        Indore's 5-star premier event planner. From grand weddings in Vijay Nagar to high-profile corporate conferences, we handle everything 24/7.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="contact.html" class="bg-primary text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-accent-magenta hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex items-center gap-2">
+                            Plan Your Event <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                        <a href="portfolio.html" class="bg-white dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 px-8 py-4 rounded-xl font-bold text-lg hover:border-primary dark:hover:border-accent-magenta hover:text-primary dark:hover:text-accent-magenta transition-all duration-300">
+                            View Portfolio
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="relative animate-fade-in delay-200 lg:ml-auto w-full max-w-lg mx-auto lg:max-w-none mt-10 lg:mt-0">
+                    <div class="aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl transform hover:scale-[1.02] transition-transform duration-500 bg-slate-200">
+                        <img class="w-full h-full object-cover" alt="Luxury wedding planning Indore" src="https://cdn.jsdelivr.net/gh/Dynamo-Studio/The-Eventhue-Images@main/v1.webp" width="800" height="1000"/>
+                    </div>
+                    <div class="absolute -bottom-8 -left-8 md:-left-12 aspect-video w-48 sm:w-64 rounded-2xl overflow-hidden border-4 border-white dark:border-slate-900 shadow-2xl bg-slate-200 animate-[bounce_4s_infinite]">
+                        <img class="w-full h-full object-cover" alt="The Eventhue decor setup" src="https://cdn.jsdelivr.net/gh/Dynamo-Studio/The-Eventhue-Images@main/v2.webp" width="256" height="144"/>
+                    </div>
+                    <div class="absolute -top-6 -right-6 bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 flex items-center gap-4">
+                        <div class="bg-green-100 text-green-600 p-3 rounded-full flex items-center justify-center">
+                            <span class="material-symbols-outlined">star_rate</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-slate-900 dark:text-white leading-tight">5/5 Star</p>
+                            <p class="text-xs text-slate-500 font-medium">Google Rated</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute top-0 right-0 -translate-y-1/3 translate-x-1/3 w-[600px] h-[600px] bg-primary/10 dark:bg-primary/20 rounded-full blur-[100px] pointer-events-none"></div>
+    </section>
+
+    <section class="py-16 bg-white dark:bg-background-dark border-y border-slate-100 dark:border-slate-800 relative z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4 divide-x-0 md:divide-x divide-slate-100 dark:divide-slate-800 text-center">
+                <div class="flex flex-col items-center justify-center animate-fade-in">
+                    <h3 class="text-4xl md:text-5xl font-black font-heading text-slate-900 dark:text-white mb-2">26</h3>
+                    <p class="text-slate-500 font-medium uppercase tracking-wide text-sm">Verified Reviews</p>
+                </div>
+                <div class="flex flex-col items-center justify-center animate-fade-in delay-100">
+                    <h3 class="text-4xl md:text-5xl font-black font-heading text-slate-900 dark:text-white mb-2">5.0<span class="text-accent-magenta">★</span></h3>
+                    <p class="text-slate-500 font-medium uppercase tracking-wide text-sm">Google Rating</p>
+                </div>
+                <div class="flex flex-col items-center justify-center animate-fade-in delay-200">
+                    <h3 class="text-4xl md:text-5xl font-black font-heading text-slate-900 dark:text-white mb-2">24/7</h3>
+                    <p class="text-slate-500 font-medium uppercase tracking-wide text-sm">Open All Days</p>
+                </div>
+                <div class="flex flex-col items-center justify-center animate-fade-in delay-300">
+                    <h3 class="text-4xl md:text-5xl font-black font-heading text-slate-900 dark:text-white mb-2">₹2.5L<span class="text-accent-magenta">+</span></h3>
+                    <p class="text-slate-500 font-medium uppercase tracking-wide text-sm">Wedding Starts</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-background-light dark:bg-slate-900 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative order-2 lg:order-1">
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://cdn.jsdelivr.net/gh/Dynamo-Studio/The-Eventhue-Images@main/v3.webp" alt="Event setup by The Eventhue" class="rounded-3xl shadow-lg w-full h-64 object-cover mt-12">
+                        <img src="https://cdn.jsdelivr.net/gh/Dynamo-Studio/The-Eventhue-Images@main/v4.webp" alt="Wedding planning Indore" class="rounded-3xl shadow-lg w-full h-80 object-cover">
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <h4 class="text-accent-magenta font-bold tracking-widest uppercase mb-2">About The Eventhue</h4>
+                    <h2 class="font-heading text-4xl lg:text-5xl font-black text-slate-900 dark:text-white mb-6 leading-tight">Elite Event Planning <br>Experts in Indore</h2>
+                    <p class="text-slate-600 dark:text-slate-400 mb-6 text-lg">
+                        Based in Vijay Nagar, Indore, The Eventhue is dedicated to creating seamless and visually stunning experiences. We manage everything from corporate conferences to grand weddings with unmatched precision.
+                    </p>
+                    <p class="text-slate-600 dark:text-slate-400 mb-8 text-lg">
+                        Our team believes in a helpful nature and clear communication. With 24/7 availability, we ensure your special day—be it an anniversary, baby shower, or religious event—is managed to perfection.
+                    </p>
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-center gap-3 text-slate-800 dark:text-slate-200 font-semibold">
+                            <span class="material-symbols-outlined text-primary bg-primary/10 p-1.5 rounded-full">check</span> Corporate & Conference coordination
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-800 dark:text-slate-200 font-semibold">
+                            <span class="material-symbols-outlined text-primary bg-primary/10 p-1.5 rounded-full">check</span> Theme party & Decor design
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-800 dark:text-slate-200 font-semibold">
+                            <span class="material-symbols-outlined text-primary bg-primary/10 p-1.5 rounded-full">check</span> Religious event planning
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="inline-flex items-center gap-2 text-primary dark:text-accent-magenta font-bold hover:gap-4 transition-all duration-300">
+                        Contact Our Team <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white dark:bg-background-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div class="max-w-2xl">
+                    <h4 class="text-accent-magenta font-bold tracking-widest uppercase mb-2">Our Services</h4>
+                    <h2 class="font-heading text-4xl md:text-5xl font-black text-slate-900 dark:text-white leading-tight">What We Do Best</h2>
+                    <p class="text-slate-600 dark:text-slate-400 mt-4 text-lg">From personal celebrations to large-scale professional events, we provide end-to-end management services.</p>
+                </div>
+                <a href="services.html" class="bg-primary/10 text-primary dark:bg-slate-800 dark:text-white px-6 py-3 rounded-full font-bold hover:bg-primary hover:text-white transition-colors shrink-0">
+                    See All Services
+                </a>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="group bg-background-light dark:bg-slate-800/50 p-8 rounded-3xl hover:bg-white hover:shadow-2xl dark:hover:bg-slate-800 border border-transparent hover:border-slate-100 dark:hover:border-slate-700 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 rounded-2xl bg-white dark:bg-slate-700 shadow-md text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors mb-8">
+                        <span class="material-symbols-outlined text-3xl">favorite</span>
+                    </div>
+                    <h4 class="text-2xl font-bold font-heading text-slate-900 dark:text-white mb-4">Weddings</h4>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">Royal wedding and engagement planning with customized themes starting from ₹250,000.</p>
+                    <a href="services.html" class="text-primary dark:text-accent-magenta font-bold flex items-center gap-1 group-hover:gap-3 transition-all">Learn more <span class="material-symbols-outlined text-sm">arrow_right_alt</span></a>
+                </div>
+                
+                <div class="group bg-background-light dark:bg-slate-800/50 p-8 rounded-3xl hover:bg-white hover:shadow-2xl dark:hover:bg-slate-800 border border-transparent hover:border-slate-100 dark:hover:border-slate-700 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 rounded-2xl bg-white dark:bg-slate-700 shadow-md text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors mb-8">
+                        <span class="material-symbols-outlined text-3xl">business_center</span>
+                    </div>
+                    <h4 class="text-2xl font-bold font-heading text-slate-900 dark:text-white mb-4">Corporate</h4>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">Expert conference planning, team building event coordination, and staffing solutions for Indore businesses.</p>
+                    <a href="services.html" class="text-primary dark:text-accent-magenta font-bold flex items-center gap-1 group-hover:gap-3 transition-all">Learn more <span class="material-symbols-outlined text-sm">arrow_right_alt</span></a>
+                </div>
+                
+                <div class="group bg-background-light dark:bg-slate-800/50 p-8 rounded-3xl hover:bg-white hover:shadow-2xl dark:hover:bg-slate-800 border border-transparent hover:border-slate-100 dark:hover:border-slate-700 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 rounded-2xl bg-white dark:bg-slate-700 shadow-md text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors mb-8">
+                        <span class="material-symbols-outlined text-3xl">cake</span>
+                    </div>
+                    <h4 class="text-2xl font-bold font-heading text-slate-900 dark:text-white mb-4">Parties</h4>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">Memorable baby showers, birthday party planning, and children's event services with creative themes.</p>
+                    <a href="services.html" class="text-primary dark:text-accent-magenta font-bold flex items-center gap-1 group-hover:gap-3 transition-all">Learn more <span class="material-symbols-outlined text-sm">arrow_right_alt</span></a>
+                </div>
+                
+                <div class="group bg-background-light dark:bg-slate-800/50 p-8 rounded-3xl hover:bg-white hover:shadow-2xl dark:hover:bg-slate-800 border border-transparent hover:border-slate-100 dark:hover:border-slate-700 transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 rounded-2xl bg-white dark:bg-slate-700 shadow-md text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors mb-8">
+                        <span class="material-symbols-outlined text-3xl">temple_hindu</span>
+                    </div>
+                    <h4 class="text-2xl font-bold font-heading text-slate-900 dark:text-white mb-4">Religious</h4>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">Graceful religious event planning and venue decor design for spiritual and family gatherings.</p>
+                    <a href="services.html" class="text-primary dark:text-accent-magenta font-bold flex items-center gap-1 group-hover:gap-3 transition-all">Learn more <span class="material-symbols-outlined text-sm">arrow_right_alt</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-background-light dark:bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h4 class="text-accent-magenta font-bold tracking-widest uppercase mb-2">Portfolio</h4>
+                <h2 class="font-heading text-4xl md:text-5xl font-black text-slate-900 dark:text-white mb-6 leading-tight">Capturing Every Moment</h2>
+                <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto text-lg">Take a look at the stunning events we have brought to life across Indore.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="group relative rounded-3xl overflow-hidden shadow-md h-80">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://cdn.jsdelivr.net/gh/Dynamo-Studio/The-Eventhue-Images@main/v5.webp" alt="The Eventhue wedding decor">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 flex flex-col justify-end p-8 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <h5 class="text-white font-bold text-xl">Grand Wedding Decor</h5>
+                        <p class="text-white/80 text-sm">Wedding & Engagement</p>
+                    </div>
+                </div>
+                
+                <div class="group relative rounded-3xl overflow-hidden shadow-md h-80">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://cdn.jsdelivr.net/gh/Dynamo-Studio/The-Eventhue-Images@main/v6.webp" alt="The Eventhue corporate event">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 flex flex-col justify-end p-8 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <h5 class="text-white font-bold text-xl">Corporate Gala</h5>
+                        <p class="text-white/80 text-sm">Indore Business Center</p>
+                    </div>
+                </div>
+                
+                <div class="group relative rounded-3xl overflow-hidden shadow-md h-80">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://cdn.jsdelivr.net/gh/Dynamo-Studio/The-Eventhue-Images@main/v7.webp" alt="The Eventhue birthday party">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 flex flex-col justify-end p-8 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <h5 class="text-white font-bold text-xl">Themed Birthday</h5>
+                        <p class="text-white/80 text-sm">Theme party design</p>
+                    </div>
+                </div>
+                
+                <div class="group relative rounded-3xl overflow-hidden shadow-md h-80">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://cdn.jsdelivr.net/gh/Dynamo-Studio/The-Eventhue-Images@main/v3.webp" alt="The Eventhue event decor">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 flex flex-col justify-end p-8 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <h5 class="text-white font-bold text-xl">Anniversary Setup</h5>
+                        <p class="text-white/80 text-sm">Private event planning</p>
+                    </div>
+                </div>
+                
+                <div class="group relative rounded-3xl overflow-hidden shadow-md h-80 sm:col-span-2 lg:col-span-2">
+                    <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://cdn.jsdelivr.net/gh/Dynamo-Studio/The-Eventhue-Images@main/v1.webp" alt="The Eventhue luxury planning">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 flex flex-col justify-end p-8 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <h5 class="text-white font-bold text-2xl">Premium Wedding Reception</h5>
+                        <p class="text-white/80 text-md">Vijay Nagar, Indore</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="portfolio.html" class="inline-flex items-center gap-2 bg-white dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 px-8 py-4 rounded-xl font-bold text-lg hover:border-primary hover:text-primary transition-all duration-300">
+                    See More Projects
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white dark:bg-background-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div class="max-w-2xl">
+                    <h4 class="text-accent-magenta font-bold tracking-widest uppercase mb-2">Testimonials</h4>
+                    <h2 class="font-heading text-4xl md:text-5xl font-black text-slate-900 dark:text-white leading-tight">What Our Clients Think</h2>
+                    <p class="text-slate-600 dark:text-slate-400 mt-4 text-lg">We take pride in our 5-star reputation. Here is what people are saying about The Eventhue.</p>
+                </div>
+                <a class="flex items-center gap-2 text-primary dark:text-accent-magenta font-bold hover:underline shrink-0" href="https://www.google.com/search?q=the+eventhue+indore+reviews" target="_blank" rel="noopener">
+                    Read 26 Reviews <span class="material-symbols-outlined">north_east</span>
+                </a>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-slate-50 dark:bg-slate-800/80 p-8 rounded-3xl border border-slate-100 dark:border-slate-700 shadow-sm">
+                    <div class="flex gap-1 text-yellow-400 mb-6">
+                        <span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span>
+                    </div>
+                    <p class="text-slate-600 dark:text-slate-300 italic mb-8 leading-relaxed">"OWNER R VERY GOOD AND HELPFULL NATURE. WEDDING PLANS ARE SO CLEAR. MANAGEMENT IS ALSO GOOD."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="size-14 rounded-full bg-primary text-white flex items-center justify-center font-bold text-xl">AJ</div>
+                        <div>
+                            <h5 class="text-base font-bold text-slate-900 dark:text-white">Akash Jain</h5>
+                            <p class="text-sm text-slate-500">Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-50 dark:bg-slate-800/80 p-8 rounded-3xl border border-slate-100 dark:border-slate-700 shadow-sm">
+                    <div class="flex gap-1 text-yellow-400 mb-6">
+                        <span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span>
+                    </div>
+                    <p class="text-slate-600 dark:text-slate-300 italic mb-8 leading-relaxed">"One of the best event planners in Indore. They managed my daughter's birthday perfectly. Very creative theme party planning."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="size-14 rounded-full bg-accent-magenta text-white flex items-center justify-center font-bold text-xl">PM</div>
+                        <div>
+                            <h5 class="text-base font-bold text-slate-900 dark:text-white">Priya Mishra</h5>
+                            <p class="text-sm text-slate-500">Birthday Party</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-50 dark:bg-slate-800/80 p-8 rounded-3xl border border-slate-100 dark:border-slate-700 shadow-sm">
+                    <div class="flex gap-1 text-yellow-400 mb-6">
+                        <span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span>
+                    </div>
+                    <p class="text-slate-600 dark:text-slate-300 italic mb-8 leading-relaxed">"The Eventhue team is very professional. Our corporate event was handled with great care. Management is top notch."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="size-14 rounded-full bg-primary text-white flex items-center justify-center font-bold text-xl">RV</div>
+                        <div>
+                            <h5 class="text-base font-bold text-slate-900 dark:text-white">Rohan Verma</h5>
+                            <p class="text-sm text-slate-500">Corporate Client</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-primary text-white relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="font-heading text-5xl md:text-6xl font-black mb-8 leading-tight">Ready to Create <br><span class="text-accent-magenta">Magical</span> Moments?</h2>
+            <p class="text-xl text-white/80 max-w-2xl mx-auto mb-12">Contact the 5-star experts at The Eventhue today. We are open 24/7 to help you plan your next big event in Indore.</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4 sm:gap-6">
+                <a href="tel:+917987163098" class="bg-white text-primary px-10 py-5 rounded-2xl font-bold text-lg hover:scale-105 transition-all flex items-center justify-center gap-3">
+                    <span class="material-symbols-outlined">call</span> 079871 63098
+                </a>
+                <a href="https://wa.me/917987163098" class="bg-[#25d366] text-white px-10 py-5 rounded-2xl font-bold text-lg hover:scale-105 transition-all flex items-center justify-center gap-3">
+                    WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="bg-background-dark text-slate-300 py-16 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+            <div class="space-y-6">
+                <a href="index.html" class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-4xl text-accent-magenta">celebration</span>
+                    <h2 class="font-heading text-2xl font-black text-white uppercase tracking-tight">The Eventhue</h2>
+                </a>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Indore's top-rated event planning agency. Turning visions into reality since day one. Open 24/7.
+                </p>
+                <div class="flex gap-4">
+                    <a href="https://wa.me/917987163098" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-accent-magenta transition-colors"><span class="material-symbols-outlined text-sm">chat</span></a>
+                    <a href="tel:+917987163098" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-accent-magenta transition-colors"><span class="material-symbols-outlined text-sm">call</span></a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase tracking-wider text-sm">Quick Links</h4>
+                <ul class="space-y-4">
+                    <li><a href="index.html" class="hover:text-accent-magenta text-sm">Home</a></li>
+                    <li><a href="services.html" class="hover:text-accent-magenta text-sm">Services</a></li>
+                    <li><a href="portfolio.html" class="hover:text-accent-magenta text-sm">Portfolio</a></li>
+                    <li><a href="contact.html" class="hover:text-accent-magenta text-sm">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase tracking-wider text-sm">Our Services</h4>
+                <ul class="space-y-4">
+                    <li><a href="services.html" class="hover:text-accent-magenta text-sm">Wedding Planning</a></li>
+                    <li><a href="services.html" class="hover:text-accent-magenta text-sm">Corporate Events</a></li>
+                    <li><a href="services.html" class="hover:text-accent-magenta text-sm">Birthday Parties</a></li>
+                    <li><a href="services.html" class="hover:text-accent-magenta text-sm">Religious Events</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase tracking-wider text-sm">Contact Info</h4>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-accent-magenta shrink-0">location_on</span>
+                        <span class="text-sm">Shop No 12, Geetanjali Market, Vijay Nagar, Indore 452010</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-accent-magenta shrink-0">call</span>
+                        <a href="tel:+917987163098" class="text-sm">079871 63098</a>
+                    </li>
+                    <li class="flex items-center gap-3 mt-4">
+                        <span class="inline-flex items-center justify-center bg-green-500/20 text-green-500 text-xs font-bold px-2 py-1 rounded-md">Open 24/7</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="pt-8 border-t border-slate-800 text-center md:flex justify-between items-center gap-4">
+            <p class="text-sm text-slate-500">&copy; 2026 The Eventhue Indore. All rights reserved.</p>
+            <p class="text-sm text-slate-500">Made with ❤️ for beautiful memories</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const mobToggle = document.getElementById('mob-toggle');
+        const mobClose = document.getElementById('mob-close');
+        const mobMenuOverlay = document.getElementById('mob-menu');
+        const mobSidebar = document.getElementById('mob-sidebar');
+
+        function openMenu() {
+            mobMenuOverlay.classList.remove('hidden');
+            setTimeout(() => { mobSidebar.classList.remove('translate-x-full'); }, 10);
+        }
+
+        function closeMenu() {
+            mobSidebar.classList.add('translate-x-full');
+            setTimeout(() => { mobMenuOverlay.classList.add('hidden'); }, 300);
+        }
+
+        mobToggle.addEventListener('click', openMenu);
+        mobClose.addEventListener('click', closeMenu);
+        mobMenuOverlay.addEventListener('click', closeMenu);
+    });
+</script>
+</body>
+</html>
